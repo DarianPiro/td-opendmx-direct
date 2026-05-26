@@ -1,0 +1,29 @@
+# TouchDesigner backups & temp files
+*.toe.bak
+*.tox.bak
+*-Backup*.toe
+*-Backup*.tox
+*.[0-9].toe
+*.[0-9][0-9].toe
+*.[0-9].tox
+*.[0-9][0-9].tox
+Backup/
+local/
+debug/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (in case examples grow scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
